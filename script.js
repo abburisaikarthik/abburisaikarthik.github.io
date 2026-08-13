@@ -114,6 +114,11 @@ class ParticleCanvas {
    SCROLL REVEAL ANIMATION
    ============================================ */
 function initScrollReveal() {
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.reveal').forEach((el) => el.classList.add('revealed'));
+    return;
+  }
+
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -138,7 +143,15 @@ function initNavbar() {
   const navbar = document.querySelector('.navbar');
   const navLinks = document.querySelector('.nav-links');
   const hamburger = document.querySelector('.nav-hamburger');
-  const links = document.querySelectorAll('.nav-links a:not(.nav-resume-btn)');
+  const links = document.querySelectorAll('.nav-links a');
+
+  function closeMenu() {
+    hamburger?.classList.remove('active');
+    navLinks?.classList.remove('open');
+    hamburger?.setAttribute('aria-expanded', 'false');
+    hamburger?.setAttribute('aria-label', 'Open navigation menu');
+    document.body.style.overflow = '';
+  }
 
   // Scroll effect
   let lastScroll = 0;
@@ -159,15 +172,18 @@ function initNavbar() {
     hamburger.addEventListener('click', () => {
       hamburger.classList.toggle('active');
       navLinks.classList.toggle('open');
-      document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+      const isOpen = navLinks.classList.contains('open');
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+      hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+      document.body.style.overflow = isOpen ? 'hidden' : '';
     });
 
     links.forEach((link) => {
-      link.addEventListener('click', () => {
-        hamburger.classList.remove('active');
-        navLinks.classList.remove('open');
-        document.body.style.overflow = '';
-      });
+      link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') closeMenu();
     });
   }
 
@@ -204,11 +220,16 @@ function initTypewriter() {
   if (!el) return;
 
   const roles = [
-    'scalable AI systems.',
-    'RAG pipelines.',
-    'cloud infrastructure.',
-    'intelligent software.',
+    'production RAG systems.',
+    'Python microservices.',
+    'GPU-aware AI platforms.',
+    'cloud-native backends.',
   ];
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    el.textContent = roles[0];
+    return;
+  }
   let roleIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
@@ -310,10 +331,14 @@ function initSmoothScroll() {
    INITIALIZE EVERYTHING
    ============================================ */
 document.addEventListener('DOMContentLoaded', () => {
-  new ParticleCanvas('hero-canvas');
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new ParticleCanvas('hero-canvas');
+  }
   initScrollReveal();
   initNavbar();
   initTypewriter();
   initCounters();
   initSmoothScroll();
+  const year = document.getElementById('current-year');
+  if (year) year.textContent = new Date().getFullYear();
 });
