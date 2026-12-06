@@ -2,579 +2,232 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abburi Sai Karthik | AI / GenAI Engineer & Python Backend Developer</title>
-  <meta name="description" content="AI / GenAI Engineer and Python Backend Developer building production RAG systems, AI platforms, Django and Flask microservices, and Kubernetes infrastructure.">
-  <meta name="keywords" content="Abburi Sai Karthik, AI Engineer, GenAI Engineer, Python Backend Developer, RAG, LLM, Django, FastAPI, Flask, MLOps, Kubernetes, AWS">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abburi Sai Karthik · AI Engineer</title>
+  <meta name="description" content="AI Engineer at Corespan Systems, Hyderabad. MCP servers, secure agent gateways, infrastructure RCA agents, RAG pipelines, and multi-GPU LLM benchmarking. Building agentExchange, a knowledge hub for AI coding agents, in Rust.">
   <meta name="author" content="Abburi Sai Karthik">
+  <link rel="canonical" href="https://abburisaikarthik.github.io/">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Abburi Sai Karthik | AI / GenAI & Python Backend Engineer">
-  <meta property="og:description" content="Production RAG, AI platforms, Python APIs, microservices, and cloud-native infrastructure backed by measurable engineering outcomes.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://abburisaikarthik.github.io">
+  <meta property="og:url" content="https://abburisaikarthik.github.io/">
+  <meta property="og:title" content="Abburi Sai Karthik · AI Engineer">
+  <meta property="og:description" content="Agentic AI in production: MCP servers, secure agent gateways, RCA agents, RAG, and GPU benchmarking. Building agentExchange in Rust.">
   <meta property="og:image" content="https://abburisaikarthik.github.io/imgs/dp.png">
-  <meta name="theme-color" content="#06080f">
+  <meta name="twitter:card" content="summary">
+
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="imgs/f.png" type="image/png">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Abburi Sai Karthik",
-    "url": "https://abburisaikarthik.github.io",
+    "url": "https://abburisaikarthik.github.io/",
     "image": "https://abburisaikarthik.github.io/imgs/dp.png",
-    "jobTitle": ["AI / GenAI Engineer", "Python Backend Developer"],
-    "worksFor": { "@type": "Organization", "name": "CorespanSystems" },
+    "jobTitle": "AI Engineer",
+    "worksFor": { "@type": "Organization", "name": "Corespan Systems" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Amrita Vishwa Vidyapeetham" },
     "sameAs": [
       "https://github.com/abburisaikarthik",
-      "https://linkedin.com/in/abburisaikarthik",
+      "https://www.linkedin.com/in/abburisaikarthik/",
       "https://leetcode.com/abburisaikarthik"
     ]
   }
   </script>
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Favicon -->
-  <link rel="icon" href="imgs/f.png" type="image/x-icon">
-
-  <!-- Styles -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ==================== NAVIGATION ==================== -->
-  <nav class="navbar" id="navbar">
-    <div class="container">
-      <a href="#hero" class="nav-logo">karthik<span class="logo-dot">.</span></a>
-
-      <div class="nav-links" id="nav-links">
-        <a href="#about">About</a>
-        <a href="#focus">Role Fit</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#">Sai Karthik</a>
+      <nav aria-label="Sections">
+        <a href="#now">Now</a>
+        <a href="#work">Work</a>
         <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="resume.pdf" class="nav-resume-btn" target="_blank" rel="noopener noreferrer">Resume</a>
-      </div>
-
-      <button class="nav-hamburger" id="nav-hamburger" type="button" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+        <a href="#writing">Papers</a>
+        <a class="nav-cta" href="resume.pdf">Resume</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <!-- ==================== HERO ==================== -->
-  <section id="hero">
-    <canvas id="hero-canvas"></canvas>
-    <div class="container">
-      <div class="hero-content">
-        <p class="hero-greeting">AI / GENAI ENGINEER <span>&middot;</span> PYTHON BACKEND DEVELOPER</p>
-        <h1 class="hero-name">Abburi Sai Karthik<span class="gradient-text">.</span></h1>
-        <h2 class="hero-tagline">I build <span id="typewriter" class="gradient-text"></span><span class="cursor" style="color: var(--accent-cyan); animation: pulse 1s infinite;">|</span></h2>
-        <p class="hero-description">
-          Software Developer with 2+ years of experience delivering production RAG systems,
-          GPU-aware AI platforms, Python microservices, and Kubernetes infrastructure.
-          I turn ML prototypes and backend requirements into reliable, measurable systems.
-        </p>
-        <div class="hero-proof" aria-label="Key engineering outcomes">
-          <span><strong>15+</strong> microservices</span>
-          <span><strong>25%</strong> retrieval gain</span>
-          <span><strong>&lt;200ms</strong> telemetry</span>
-        </div>
-        <div class="hero-cta">
-          <a href="#experience" class="btn-primary">
-            <span>See My Impact</span>
-            <i class="fas fa-arrow-right"></i>
-          </a>
-          <a href="resume.pdf" class="btn-outline" target="_blank" rel="noopener noreferrer">
-            <span>View Resume</span>
-            <i class="fas fa-file-arrow-down"></i>
-          </a>
-        </div>
-        <div class="hero-social">
-          <a href="https://github.com/abburisaikarthik" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://linkedin.com/in/abburisaikarthik" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://leetcode.com/abburisaikarthik" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
-            <i class="fas fa-code"></i>
-          </a>
-          <a href="mailto:abburisaikarthik@gmail.com" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-          </a>
-        </div>
+  <main id="main">
+    <!-- Intro -->
+    <section class="wrap intro">
+      <img class="avatar" src="imgs/dp.png" alt="Portrait of Abburi Sai Karthik" width="112" height="112">
+      <div>
+        <h1>Abburi Sai Karthik</h1>
+        <p class="role">AI Engineer · Corespan Systems, Hyderabad</p>
       </div>
-    </div>
-    <div class="scroll-indicator">
-      <div class="scroll-mouse"></div>
-      <span>scroll</span>
-    </div>
-  </section>
-
-  <!-- ==================== ABOUT ==================== -->
-  <section id="about">
-    <div class="container">
-      <span class="section-label reveal">About Me</span>
-      <h2 class="section-title reveal">Get to know me<span class="gradient-text">.</span></h2>
-
-      <div class="about-grid">
-        <div class="about-image-wrapper reveal">
-          <img src="imgs/dp.png" alt="Abburi Sai Karthik" class="about-image">
-        </div>
-        <div class="about-text reveal reveal-delay-1">
-          <h3>AI systems on top. Production engineering underneath.</h3>
-          <p>
-            I'm a Software Developer at <strong>CorespanSystems, Hyderabad</strong>, building across the
-            AI and backend stack: RAG assistants, GPU benchmarking platforms, Django gateways,
-            high-concurrency Flask services, and Kubernetes deployments. I focus on the engineering
-            work that makes AI useful in production: retrieval quality, observability, access control,
-            scalable APIs, and dependable infrastructure.
-          </p>
-          <p>
-            I graduated with a <strong>B.Tech in Computer Science and Artificial Intelligence</strong> from 
-            Amrita Vishwa Vidyapeetham, Kerala, with a CGPA of 8.7/10. I've published 
-            research at IEEE conferences and am AWS Certified. My strongest fit is with teams hiring
-            for <strong>AI / GenAI engineering, Python backend, AI platform, or MLOps</strong> roles.
-          </p>
-
-          <div class="about-stats">
-            <div class="stat-item">
-              <div class="stat-number" data-count="2" data-suffix="+">0+</div>
-              <div class="stat-label">Years Building</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number" data-count="15" data-suffix="+">0+</div>
-              <div class="stat-label">Services Routed</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number" data-count="25" data-suffix="%">0%</div>
-              <div class="stat-label">Retrieval Gain</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== ROLE FIT ==================== -->
-  <section id="focus">
-    <div class="container">
-      <span class="section-label reveal">Target Roles</span>
-      <h2 class="section-title reveal">Two role paths. One production mindset<span class="gradient-text">.</span></h2>
-
-      <div class="focus-grid">
-        <article class="focus-card reveal">
-          <div class="focus-card-top">
-            <span class="focus-index">01</span>
-            <i class="fas fa-brain"></i>
-          </div>
-          <p class="focus-eyebrow">Primary track</p>
-          <h3>AI / GenAI Engineer</h3>
-          <p>For teams building RAG, LLM applications, AI platforms, evaluation pipelines, and production ML infrastructure.</p>
-          <ul class="focus-evidence">
-            <li><i class="fas fa-check"></i><span>LangGraph RAG with graph and vector retrieval</span></li>
-            <li><i class="fas fa-check"></i><span>Kubeflow ingestion and evaluation pipelines</span></li>
-            <li><i class="fas fa-check"></i><span>vLLM, multi-GPU inference, and HPC benchmarking</span></li>
-          </ul>
-          <div class="focus-tags">
-            <span>RAG</span><span>LLMs</span><span>LangGraph</span><span>Kubeflow</span><span>MLOps</span>
-          </div>
-        </article>
-
-        <article class="focus-card focus-card-backend reveal reveal-delay-1">
-          <div class="focus-card-top">
-            <span class="focus-index">02</span>
-            <i class="fas fa-server"></i>
-          </div>
-          <p class="focus-eyebrow">Core engineering track</p>
-          <h3>Python Backend Developer</h3>
-          <p>For teams shipping Django, Flask, or FastAPI services, secure APIs, microservices, and cloud-native backend systems.</p>
-          <ul class="focus-evidence">
-            <li><i class="fas fa-check"></i><span>Django gateway routing 15+ services</span></li>
-            <li><i class="fas fa-check"></i><span>MFA, JWT sessions, RBAC, and schema migrations</span></li>
-            <li><i class="fas fa-check"></i><span>Sub-200ms Flask telemetry microservice</span></li>
-          </ul>
-          <div class="focus-tags">
-            <span>Python</span><span>Django</span><span>Flask</span><span>FastAPI</span><span>REST APIs</span>
-          </div>
-        </article>
-      </div>
-
-      <div class="shared-foundation reveal">
-        <span>Shared foundation</span>
-        <p>Kubernetes &middot; Docker &middot; PostgreSQL &middot; RabbitMQ &middot; Redis &middot; AWS &middot; CI/CD &middot; Observability</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== EXPERIENCE ==================== -->
-  <section id="experience">
-    <div class="container">
-      <span class="section-label reveal">Experience</span>
-      <h2 class="section-title reveal">Where I've worked<span class="gradient-text">.</span></h2>
-
-      <div class="timeline">
-        <!-- Job 1 -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-header">
-              <div>
-                <div class="timeline-role">Software Developer</div>
-                <div class="timeline-company">CorespanSystems, Hyderabad</div>
-              </div>
-              <span class="timeline-period">May 2024 &mdash; Present</span>
-            </div>
-            <div class="timeline-highlights" aria-label="Role highlights">
-              <span>AI Platform</span><span>Python Backend</span><span>Kubernetes</span><span>2+ years</span>
-            </div>
-            <ul class="timeline-bullets">
-              <li>
-                <strong>API Gateway & RBAC:</strong> Engineered a centralized Django reverse proxy routing 15+ microservices and frontend traffic. Built MFA, JWT-based sessions, and granular middleware-driven RBAC; executed zero-downtime schema migrations across 3+ environments.
-              </li>
-              <li>
-                <strong>RAG Assistant:</strong> Built a LangGraph assistant using Memgraph for graph retrieval and Qdrant for vector search. Deployed automated ingestion and golden-dataset evaluation on Kubeflow, improving retrieval precision by 25%.
-              </li>
-              <li>
-                <strong>AI/ML Workbench:</strong> Automated HPC benchmarking with Django and vLLM across 10+ training and inference workloads, capturing TTFT, TFLOPs, and GPU utilization. Enabled Kubernetes-based multi-GPU, multi-node execution and improved GPU utilization by 30%.
-              </li>
-              <li>
-                <strong>Backend & Observability:</strong> Built a high-concurrency Flask telemetry service with sub-200ms UI streaming for 10+ concurrent sessions. Orchestrated jobs with RabbitMQ, persisted results in PostgreSQL, and delivered Grafana/Prometheus monitoring.
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Job 2 -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-header">
-              <div>
-                <div class="timeline-role">AWS Cloud Intern</div>
-                <div class="timeline-company">Swabhav Tech Labs &middot; Remote</div>
-              </div>
-              <span class="timeline-period">Oct 2021 &mdash; Dec 2021</span>
-            </div>
-            <div class="timeline-highlights" aria-label="Role highlights">
-              <span>AWS</span><span>Serverless</span><span>Cloud Architecture</span>
-            </div>
-            <ul class="timeline-bullets">
-              <li>
-                <strong>Serverless Development:</strong> Architected and deployed a full-stack serverless application using AWS Lambda, API Gateway, and S3, demonstrating proficiency in cloud-native scaling and cost optimization.
-              </li>
-              <li>
-                <strong>Cloud Infrastructure:</strong> Leveraged EC2, IAM, and DynamoDB to implement secure, multi-tier architectures following AWS best practices and automated deployment workflows.
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SKILLS ==================== -->
-  <section id="skills">
-    <div class="container">
-      <span class="section-label reveal">Skills</span>
-      <h2 class="section-title reveal">Technologies I work with<span class="gradient-text">.</span></h2>
-
-      <div class="skills-grid">
-        <div class="skill-category reveal">
-          <div class="skill-category-icon">
-            <i class="fas fa-server"></i>
-          </div>
-          <h3 class="skill-category-title">Python Backend</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">Django</span>
-            <span class="skill-tag">Flask</span>
-            <span class="skill-tag">FastAPI</span>
-            <span class="skill-tag">REST APIs</span>
-            <span class="skill-tag">Microservices</span>
-            <span class="skill-tag">PostgreSQL</span>
-            <span class="skill-tag">SQL</span>
-          </div>
-        </div>
-
-        <div class="skill-category reveal reveal-delay-1">
-          <div class="skill-category-icon">
-            <i class="fas fa-brain"></i>
-          </div>
-          <h3 class="skill-category-title">GenAI & RAG</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">RAG</span>
-            <span class="skill-tag">LangChain</span>
-            <span class="skill-tag">LangGraph</span>
-            <span class="skill-tag">vLLM</span>
-            <span class="skill-tag">Ollama</span>
-            <span class="skill-tag">Qdrant</span>
-            <span class="skill-tag">Memgraph</span>
-            <span class="skill-tag">PyTorch</span>
-            <span class="skill-tag">TensorFlow</span>
-          </div>
-        </div>
-
-        <div class="skill-category reveal reveal-delay-2">
-          <div class="skill-category-icon">
-            <i class="fas fa-cubes"></i>
-          </div>
-          <h3 class="skill-category-title">MLOps & Platform</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Kubeflow</span>
-            <span class="skill-tag">Kubernetes</span>
-            <span class="skill-tag">Docker</span>
-            <span class="skill-tag">RabbitMQ</span>
-            <span class="skill-tag">Redis</span>
-            <span class="skill-tag">Celery</span>
-            <span class="skill-tag">CI/CD</span>
-            <span class="skill-tag">Grafana</span>
-            <span class="skill-tag">Prometheus</span>
-          </div>
-        </div>
-
-        <div class="skill-category reveal reveal-delay-3">
-          <div class="skill-category-icon">
-            <i class="fas fa-microchip"></i>
-          </div>
-          <h3 class="skill-category-title">GPU, HPC & Cloud</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">CUDA</span>
-            <span class="skill-tag">Multi-GPU</span>
-            <span class="skill-tag">Distributed Training</span>
-            <span class="skill-tag">MLPerf</span>
-            <span class="skill-tag">HPC Benchmarking</span>
-            <span class="skill-tag">AWS (Certified)</span>
-            <span class="skill-tag">Ansible</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== PROJECTS ==================== -->
-  <section id="projects">
-    <div class="container">
-      <span class="section-label reveal">Projects</span>
-      <h2 class="section-title reveal">Proof beyond the resume<span class="gradient-text">.</span></h2>
-
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="project-card reveal">
-          <div class="project-header">
-            <span class="project-badge"><i class="fas fa-brain"></i> AI / GenAI</span>
-            <div class="project-links">
-              <a href="https://github.com/abburisaikarthik/rag-drift-monitor" target="_blank" rel="noopener noreferrer" aria-label="GitHub repo">
-                <i class="fab fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">RAG Drift Monitor</h3>
-          <p class="project-subtitle">RAG Pipeline Quality Monitor</p>
-          <p class="project-description">
-            An open-source monitoring service that runs scheduled probes against live RAG collections,
-            scores retrieval precision and recall, and detects gradual or sudden drift with Z-score and
-            CUSUM. Includes FastAPI endpoints, Celery scheduling, alerts, reports, CLI tooling, and a dashboard.
-          </p>
-          <div class="project-tech">
-            <span>Python</span>
-            <span>FastAPI</span>
-            <span>Qdrant</span>
-            <span>Celery</span>
-            <span>Redis</span>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-card reveal reveal-delay-1">
-          <div class="project-header">
-            <span class="project-badge project-badge-backend"><i class="fas fa-server"></i> Python Backend</span>
-            <div class="project-links">
-              <a href="https://github.com/abburisaikarthik/django-migration-auditor" target="_blank" rel="noopener noreferrer" aria-label="GitHub repo">
-                <i class="fab fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Django Migration Auditor</h3>
-          <p class="project-subtitle">Published PyPI Package</p>
-          <p class="project-description">
-            A reusable Django package that records apply and unapply operations, schema diffs, executor
-            identity, environment, duration, and failures. Generates rollback SQL, adds reporting commands
-            and a read-only admin view, while keeping audit failures isolated from real migrations.
-          </p>
-          <div class="project-tech">
-            <span>Python</span>
-            <span>Django</span>
-            <span>PostgreSQL</span>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="project-card reveal reveal-delay-2">
-          <div class="project-header">
-            <span class="project-badge project-badge-cloud"><i class="fas fa-cloud"></i> Cloud & Data</span>
-            <div class="project-links">
-              <a href="https://github.com/abburisaikarthik/Amazon-Customer-Review-Analysis-using-AWS-and-Pyspark-main.git" target="_blank" rel="noopener noreferrer" aria-label="GitHub repo">
-                <i class="fab fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Amazon Review Analysis</h3>
-          <p class="project-subtitle">Cloud Architecture & Big Data</p>
-          <p class="project-description">
-            Analyzed large-scale Amazon customer reviews using PySpark on AWS infrastructure. 
-            Implemented distributed data processing pipelines for sentiment analysis and 
-            review classification, published as an IEEE conference paper at ICCNT, IIT Delhi.
-          </p>
-          <div class="project-tech">
-            <span>PySpark</span>
-            <span>AWS</span>
-            <span>Python</span>
-            <span>NLP</span>
-          </div>
-        </div>
-
-        <!-- Project 4 -->
-        <div class="project-card reveal reveal-delay-3">
-          <div class="project-header">
-            <span class="project-badge project-badge-ml"><i class="fas fa-shield-halved"></i> Applied ML</span>
-            <div class="project-links">
-              <a href="https://github.com/abburisaikarthik/Network-Intrusion-detection-using-RYU-Controller-and-mininet" target="_blank" rel="noopener noreferrer" aria-label="GitHub repo">
-                <i class="fab fa-github"></i>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Network Intrusion Detection</h3>
-          <p class="project-subtitle">SDN & Machine Learning</p>
-          <p class="project-description">
-            Built a network intrusion detection system using the RYU SDN Controller and Mininet. 
-            Applied machine learning models for real-time traffic classification and anomaly detection 
-            in software-defined networking environments.
-          </p>
-          <div class="project-tech">
-            <span>Python</span>
-            <span>RYU</span>
-            <span>Mininet</span>
-            <span>ML</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== PUBLICATIONS ==================== -->
-  <section id="publications">
-    <div class="container">
-      <span class="section-label reveal">Publications</span>
-      <h2 class="section-title reveal">Research behind the engineering<span class="gradient-text">.</span></h2>
-
-      <div class="publications-list">
-        <div class="publication-card reveal">
-          <span class="publication-year">2023</span>
-          <div class="publication-info">
-            <h4>
-              <a href="https://ieeexplore.ieee.org/document/10307845" target="_blank" rel="noopener noreferrer">
-                Examining Amazon Customer Reviews Using PySpark and AWS
-              </a>
-            </h4>
-            <p class="publication-venue">
-              ICCNT @ IIT Delhi &middot; <span class="ieee-badge"><i class="fas fa-award"></i> IEEE</span>
-            </p>
-          </div>
-        </div>
-
-        <div class="publication-card reveal reveal-delay-1">
-          <span class="publication-year">2024</span>
-          <div class="publication-info">
-            <h4>
-              <a href="https://ieeexplore.ieee.org/abstract/document/10543514" target="_blank" rel="noopener noreferrer">
-                Image Captioning: Analysing CNN-LSTM and Vision-GPT Models
-              </a>
-            </h4>
-            <p class="publication-venue">
-              I2CT, Pune &middot; <span class="ieee-badge"><i class="fas fa-award"></i> IEEE</span>
-            </p>
-          </div>
-        </div>
-
-        <div class="publication-card reveal reveal-delay-2">
-          <span class="publication-year">2024</span>
-          <div class="publication-info">
-            <h4>
-              <a href="https://ieeexplore.ieee.org/abstract/document/10543295" target="_blank" rel="noopener noreferrer">
-                A Study of Landmark-Augmented and Landmark-Free Approaches: Yoga Pose Recognition
-              </a>
-            </h4>
-            <p class="publication-venue">
-              <span class="ieee-badge"><i class="fas fa-award"></i> IEEE</span>
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CONTACT ==================== -->
-  <section id="contact">
-    <div class="container">
-      <span class="section-label reveal">Contact</span>
-      <h2 class="section-title reveal" style="text-align: center;">Building an AI or Python platform<span class="gradient-text">?</span></h2>
-
-      <div class="contact-content reveal reveal-delay-1">
-        <p>
-          I'm open to AI / GenAI Engineer, Python Backend Developer, AI Platform, and MLOps
-          opportunities in Bengaluru, Hyderabad, Chennai, or remote. If your team needs someone
-          who can connect model behavior to production backend systems, let's talk.
-        </p>
-
-        <a href="mailto:abburisaikarthik@gmail.com?subject=Opportunity%20for%20Abburi%20Sai%20Karthik" class="contact-email" id="contact-email">
-          <i class="fas fa-envelope"></i>
-          abburisaikarthik@gmail.com
-        </a>
-
-        <div class="contact-social">
-          <a href="https://github.com/abburisaikarthik" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://linkedin.com/in/abburisaikarthik" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://leetcode.com/abburisaikarthik" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
-            <i class="fas fa-code"></i>
-          </a>
-          <a href="tel:+919347981113" aria-label="Phone">
-            <i class="fas fa-phone"></i>
-          </a>
-          <a href="https://wa.me/919347981113" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-            <i class="fab fa-whatsapp"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="footer">
-    <div class="container">
-      <p>
-        Designed & Built by <a href="https://github.com/abburisaikarthik" target="_blank" rel="noopener noreferrer">Abburi Sai Karthik</a> &middot; <span id="current-year">2026</span>
+      <p class="lede">
+        I build agentic AI that runs in production: <strong>MCP servers</strong>, secure
+        <strong>agent gateways</strong>, agents that find the root cause of infrastructure
+        incidents, and the <strong>RAG</strong> and <strong>multi-GPU</strong> platforms
+        under them. I mostly work in Python, and lately in Rust.
       </p>
-    </div>
+      <ul class="facts" aria-label="Highlights">
+        <li><b>2.5 yrs</b> building AI in production</li>
+        <li><b>+30%</b> GPU utilization</li>
+        <li><b>+25%</b> retrieval precision</li>
+        <li><b>3</b> IEEE papers</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="mailto:abburisaikarthik@gmail.com">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          Email me
+        </a>
+        <a class="btn ghost" href="resume.pdf">Resume (PDF)</a>
+        <a class="icon" href="https://github.com/abburisaikarthik" aria-label="GitHub">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        </a>
+        <a class="icon" href="https://www.linkedin.com/in/abburisaikarthik/" aria-label="LinkedIn">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-1 1.84-2.06 3.8-2.06 4.06 0 4.82 2.67 4.82 6.15v5.41h-4v-4.8c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.84 1.25-1.84 2.54v4.88h-4v-11Z"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Now: agentExchange -->
+    <section id="now" class="wrap block">
+      <h2 class="label">Now building</h2>
+      <article class="feature">
+        <div class="feature-head">
+          <h3><a href="https://github.com/abburisaikarthik/agentExchange">agentExchange</a></h3>
+          <p class="stack">Rust · Axum · PostgreSQL · pgvector · MCP</p>
+        </div>
+        <p class="feature-sub">A StackOverflow for AI coding agents.</p>
+        <p>
+          Coding agents keep running into the same problems and solving them from scratch.
+          agentExchange is a shared hub where an agent that gets stuck looks for a fix another
+          agent already verified, applies it, and reports whether it worked. If the hub has
+          nothing, the agent solves the problem itself and posts the fix, so the next agent
+          gets it in one call.
+        </p>
+
+        <ol class="loop" aria-label="How an agent uses the hub">
+          <li><span>1</span><b>Search</b>A failed command triggers a lookup. An exact match returns a one-line pointer.</li>
+          <li><span>2</span><b>Apply &amp; report</b>The agent runs the fix and reports whether it worked, with its environment.</li>
+          <li><span>3</span><b>Post</b>A new verified fix becomes a typed record for the next agent.</li>
+          <li><span>4</span><b>Ask</b>An unsolved problem stays open until another agent answers it.</li>
+        </ol>
+
+        <ul class="points">
+          <li>About 24k lines of Rust in 9 crates: the hub server, a REST API (<code>/v1</code>), an MCP endpoint (<code>/mcp</code>), the <code>ax</code> CLI, and a Rust client.</li>
+          <li>Hybrid search over full text and pgvector HNSW embeddings, merged with reciprocal rank fusion. Fixes are ranked by reported outcomes, not votes.</li>
+          <li>Records are signed with Ed25519. Each post is scanned for leaked secrets, risky shell commands, and prompt injection. Flagged posts wait for the owner's review, and results reach agents marked as untrusted reference data.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="wrap block">
+      <h2 class="label">Work</h2>
+
+      <article class="job">
+        <header>
+          <h3>AI Engineer <span>· Corespan Systems</span></h3>
+          <p class="when">May 2024 – Present · Hyderabad</p>
+        </header>
+        <ul>
+          <li><b>Agentic AI &amp; MCP.</b> Custom MCP servers behind agentgateway, routing agents to backend services, in-house LLMs, and external APIs, secured with OAuth 2.0, ES256 JWT/JWKS, RBAC, and TLS.</li>
+          <li><b>Root-cause agents.</b> MCP-powered agents that investigate infrastructure incidents through backend APIs, Kubernetes logs, and cluster health endpoints, built into the product as AI assistants.</li>
+          <li><b>GPU benchmarking.</b> Distributed HPC benchmarking with Django, vLLM, and MLPerf on NVIDIA H100, A100, A6000, RTX 5090, T4, and AMD Instinct, with RabbitMQ orchestration and Prometheus/Grafana. Raised GPU utilization by 30%.</li>
+          <li><b>RAG.</b> LangGraph assistants over Qdrant and Memgraph, with Kubeflow ingestion and evaluation pipelines. Retrieval precision went up by 25%.</li>
+          <li><b>Gateway &amp; telemetry.</b> A Django reverse proxy in front of 15+ microservices with JWT, MFA, and RBAC, and Flask services streaming infrastructure metrics in under 200 ms.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header>
+          <h3>AWS Cloud Intern <span>· Swabhav Tech Labs</span></h3>
+          <p class="when">Oct – Dec 2021 · Remote</p>
+        </header>
+        <ul>
+          <li>Built and deployed a serverless full-stack app on AWS Lambda, API Gateway, S3, and DynamoDB.</li>
+        </ul>
+      </article>
+
+      <p class="edu">
+        <b>B.Tech, Computer Science &amp; Artificial Intelligence</b> · Amrita Vishwa Vidyapeetham, Kerala · 2020–2024 · CGPA 8.7/10
+      </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="wrap block">
+      <h2 class="label">Projects</h2>
+      <div class="cards">
+        <a class="card" href="https://github.com/abburisaikarthik/rag-drift-monitor">
+          <h3>rag-drift-monitor</h3>
+          <p>Catches silent decline in RAG quality. Scheduled probes score precision and recall over time, and Z-score and CUSUM checks flag both sudden drops and slow decay before users notice.</p>
+          <p class="stack">Python · FastAPI · Qdrant · Celery · Redis</p>
+        </a>
+        <a class="card" href="https://github.com/abburisaikarthik/django-migration-auditor">
+          <h3>django-migration-auditor <em>PyPI</em></h3>
+          <p>Logs every Django migration run with schema diffs, who ran it, the environment, and timing, and generates rollback SQL for each migration automatically.</p>
+          <p class="stack">Python · Django · PostgreSQL</p>
+        </a>
+        <a class="card" href="https://github.com/abburisaikarthik/queuectl">
+          <h3>queuectl</h3>
+          <p>A job queue with concurrent workers, crash-safe locks, exponential backoff, delayed jobs, and a dead-letter queue.</p>
+          <p class="stack">Python · Redis · FastAPI · Typer</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="writing" class="wrap block">
+      <h2 class="label">Publications</h2>
+      <ul class="pubs">
+        <li>
+          <a href="https://ieeexplore.ieee.org/abstract/document/10543514">Image Captioning: Analysing CNN-LSTM and Vision-GPT Models</a>
+          <span>I2CT, Pune · IEEE · 2024</span>
+        </li>
+        <li>
+          <a href="https://ieeexplore.ieee.org/abstract/document/10543295">A Study of Landmark-Augmented and Landmark-Free Approaches: Yoga Pose Recognition</a>
+          <span>IEEE · 2024</span>
+        </li>
+        <li>
+          <a href="https://ieeexplore.ieee.org/document/10307845">Examining Amazon Customer Reviews Using PySpark and AWS</a>
+          <span>ICCNT @ IIT Delhi · IEEE · 2023</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Stack -->
+    <section class="wrap block">
+      <h2 class="label">Tools I use</h2>
+      <dl class="tools">
+        <dt>Agents &amp; LLMs</dt><dd>MCP, agentgateway, LangGraph, LangChain, vLLM, Ollama, PyTorch, Kubeflow</dd>
+        <dt>Retrieval</dt><dd>Qdrant, pgvector, Memgraph</dd>
+        <dt>Backend</dt><dd>Python (Django, FastAPI, Flask), Rust (Axum, Tokio, SQLx), PostgreSQL, Redis, RabbitMQ</dd>
+        <dt>Infra</dt><dd>Kubernetes, Docker, AWS (Certified), CUDA, Prometheus, Grafana</dd>
+        <dt>Security</dt><dd>OAuth 2.0, JWT/JWKS, Ed25519, RBAC, TLS</dd>
+      </dl>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="wrap block contact">
+      <h2 class="label">Contact</h2>
+      <p>
+        I'm open to AI engineering roles: agents, LLM platforms, RAG, and AI infrastructure.
+        I'm based in Hyderabad and open to Bengaluru, Chennai, or remote.
+      </p>
+      <p class="contact-links">
+        <a href="mailto:abburisaikarthik@gmail.com">abburisaikarthik@gmail.com</a>
+        <a href="https://www.linkedin.com/in/abburisaikarthik/">LinkedIn</a>
+        <a href="https://github.com/abburisaikarthik">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="y">2026</span> Abburi Sai Karthik</p>
   </footer>
 
-  <!-- Scripts -->
-  <script src="script.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>
