@@ -67,18 +67,10 @@ strong, b { font-weight: 600; }
 /* Intro */
 .intro {
   display: grid;
-  grid-template-columns: auto 1fr;
-  column-gap: 22px;
-  align-items: center;
-  padding: 72px 0 40px;
+  grid-template-columns: 1fr;
+  padding: 88px 0 44px;
 }
-.avatar {
-  width: 112px; height: 112px; border-radius: 50%;
-  object-fit: cover; object-position: 50% 12%;
-  background: var(--accent-soft);
-  border: 1px solid var(--line);
-}
-h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 6px; font-weight: 700; }
+h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 6px; font-weight: 700; }
 .role { margin: 0; color: var(--muted); font-size: 15px; }
 .lede { grid-column: 1 / -1; font-size: 19px; line-height: 1.6; margin: 32px 0 0; max-width: 64ch; }
 .lede strong { color: var(--text); }
@@ -205,8 +197,7 @@ h3 { font-size: 18px; letter-spacing: -0.01em; margin: 0; line-height: 1.35; }
 @media (max-width: 720px) {
   .top nav a:not(.nav-cta):not([href="#work"]):not([href="#projects"]) { display: none; }
   .intro { padding-top: 44px; column-gap: 16px; }
-  .avatar { width: 76px; height: 76px; }
-  .lede { font-size: 17px; margin-top: 24px; }
+    .lede { font-size: 17px; margin-top: 24px; }
   .links { gap: 4px; }
   .btn { padding: 9px 13px; }
   .btn + .btn { margin-left: 4px; }
